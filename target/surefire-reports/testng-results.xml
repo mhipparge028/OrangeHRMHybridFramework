@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-28T02:33:26 IST" name="Surefire suite" finished-at="2026-06-28T02:35:50 IST" duration-ms="144001">
+    <groups>
+    </groups>
+    <test started-at="2026-06-28T02:33:26 IST" name="Surefire test" finished-at="2026-06-28T02:35:50 IST" duration-ms="144001">
+      <class name="testcases.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:33:28 IST" name="setup" finished-at="2026-06-28T02:33:42 IST" duration-ms="13707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyValidLogin(java.lang.String,java.lang.String)[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:33:42 IST" name="verifyValidLogin" data-provider="loginData" finished-at="2026-06-28T02:33:44 IST" duration-ms="1640" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:33:44 IST" name="tearDown" finished-at="2026-06-28T02:33:45 IST" duration-ms="1309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:33:45 IST" name="setup" finished-at="2026-06-28T02:33:58 IST" duration-ms="12900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyValidLogin(java.lang.String,java.lang.String)[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:33:58 IST" name="verifyValidLogin" data-provider="loginData" finished-at="2026-06-28T02:33:59 IST" duration-ms="1602" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:33:59 IST" name="tearDown" finished-at="2026-06-28T02:34:01 IST" duration-ms="1287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:01 IST" name="setup" finished-at="2026-06-28T02:34:12 IST" duration-ms="11637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPageTitle()[pri:1, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:12 IST" name="verifyPageTitle" finished-at="2026-06-28T02:34:12 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:12 IST" name="tearDown" finished-at="2026-06-28T02:34:14 IST" duration-ms="1396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:14 IST" name="setup" finished-at="2026-06-28T02:34:26 IST" duration-ms="12315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginPageUrl()[pri:2, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:26 IST" name="verifyLoginPageUrl" finished-at="2026-06-28T02:34:26 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPageUrl -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:26 IST" name="tearDown" finished-at="2026-06-28T02:34:27 IST" duration-ms="1362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:27 IST" name="setup" finished-at="2026-06-28T02:34:39 IST" duration-ms="11725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyOrangeHRMLogo()[pri:3, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:39 IST" name="verifyOrangeHRMLogo" finished-at="2026-06-28T02:34:40 IST" duration-ms="580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOrangeHRMLogo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:40 IST" name="tearDown" finished-at="2026-06-28T02:34:41 IST" duration-ms="1162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:41 IST" name="setup" finished-at="2026-06-28T02:34:53 IST" duration-ms="11812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyUsernameField()[pri:4, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:53 IST" name="verifyUsernameField" finished-at="2026-06-28T02:34:53 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUsernameField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:53 IST" name="tearDown" finished-at="2026-06-28T02:34:54 IST" duration-ms="1514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:34:54 IST" name="setup" finished-at="2026-06-28T02:35:06 IST" duration-ms="11770" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPasswordField()[pri:5, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:06 IST" name="verifyPasswordField" finished-at="2026-06-28T02:35:06 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPasswordField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:06 IST" name="tearDown" finished-at="2026-06-28T02:35:08 IST" duration-ms="1462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:08 IST" name="setup" finished-at="2026-06-28T02:35:19 IST" duration-ms="11639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginButton()[pri:6, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:19 IST" name="verifyLoginButton" finished-at="2026-06-28T02:35:19 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:19 IST" name="tearDown" finished-at="2026-06-28T02:35:21 IST" duration-ms="1495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:21 IST" name="setup" finished-at="2026-06-28T02:35:32 IST" duration-ms="11768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyForgotPasswordLink()[pri:7, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:32 IST" name="verifyForgotPasswordLink" finished-at="2026-06-28T02:35:33 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyForgotPasswordLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:33 IST" name="tearDown" finished-at="2026-06-28T02:35:34 IST" duration-ms="1298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:34 IST" name="setup" finished-at="2026-06-28T02:35:47 IST" duration-ms="13053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginButtonClick()[pri:8, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:47 IST" name="verifyLoginButtonClick" finished-at="2026-06-28T02:35:49 IST" duration-ms="2106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginButtonClick -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.LoginTest@1ffe63b9]" started-at="2026-06-28T02:35:49 IST" name="tearDown" finished-at="2026-06-28T02:35:50 IST" duration-ms="1364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.LoginTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

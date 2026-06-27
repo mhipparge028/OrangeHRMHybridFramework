@@ -1,0 +1,76 @@
+2026-06-28 02:04:43 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:04:56 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:04:56 [main] INFO  utilities.LoggerUtility - Entering Username
+2026-06-28 02:04:57 [main] INFO  utilities.LoggerUtility - Entering Password
+2026-06-28 02:04:57 [main] INFO  utilities.LoggerUtility - Clicking Login Button
+2026-06-28 02:04:58 [main] INFO  utilities.LoggerUtility - Login Successful
+2026-06-28 02:04:59 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:05:12 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:05:12 [main] INFO  utilities.LoggerUtility - Entering Username
+2026-06-28 02:05:12 [main] INFO  utilities.LoggerUtility - Entering Password
+2026-06-28 02:05:12 [main] INFO  utilities.LoggerUtility - Clicking Login Button
+2026-06-28 02:05:13 [main] INFO  utilities.LoggerUtility - Login Successful
+2026-06-28 02:15:22 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:15:35 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:15:35 [main] INFO  utilities.LoggerUtility - Entering Username
+2026-06-28 02:15:35 [main] INFO  utilities.LoggerUtility - Entering Password
+2026-06-28 02:15:35 [main] INFO  utilities.LoggerUtility - Clicking Login Button
+2026-06-28 02:15:36 [main] INFO  utilities.LoggerUtility - Login Successful
+2026-06-28 02:15:38 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:15:50 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:15:50 [main] INFO  utilities.LoggerUtility - Entering Username
+2026-06-28 02:15:50 [main] INFO  utilities.LoggerUtility - Entering Password
+2026-06-28 02:15:50 [main] INFO  utilities.LoggerUtility - Clicking Login Button
+2026-06-28 02:15:52 [main] INFO  utilities.LoggerUtility - Login Successful
+2026-06-28 02:15:53 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:16:05 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:16:07 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:16:19 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:16:21 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:16:33 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:16:35 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:16:47 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:16:49 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:17:00 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:17:02 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:17:14 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:17:15 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:17:28 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:17:30 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:17:43 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:27:50 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:28:03 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:28:03 [main] INFO  utilities.LoggerUtility - Entering Username
+2026-06-28 02:28:03 [main] INFO  utilities.LoggerUtility - Entering Password
+2026-06-28 02:28:03 [main] INFO  utilities.LoggerUtility - Clicking Login Button
+2026-06-28 02:28:05 [main] INFO  utilities.LoggerUtility - Login Successful
+2026-06-28 02:28:06 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:30:43 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:33:28 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:33:42 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:33:42 [main] INFO  utilities.LoggerUtility - Entering Username
+2026-06-28 02:33:42 [main] INFO  utilities.LoggerUtility - Entering Password
+2026-06-28 02:33:42 [main] INFO  utilities.LoggerUtility - Clicking Login Button
+2026-06-28 02:33:44 [main] INFO  utilities.LoggerUtility - Login Successful
+2026-06-28 02:33:45 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:33:58 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:33:58 [main] INFO  utilities.LoggerUtility - Entering Username
+2026-06-28 02:33:58 [main] INFO  utilities.LoggerUtility - Entering Password
+2026-06-28 02:33:58 [main] INFO  utilities.LoggerUtility - Clicking Login Button
+2026-06-28 02:33:59 [main] INFO  utilities.LoggerUtility - Login Successful
+2026-06-28 02:34:01 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:34:12 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:34:14 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:34:26 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:34:27 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:34:39 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:34:41 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:34:53 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:34:54 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:35:06 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:35:08 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:35:19 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:35:21 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:35:32 [main] INFO  utilities.LoggerUtility - Application Launched
+2026-06-28 02:35:34 [main] INFO  utilities.LoggerUtility - Launching Browser
+2026-06-28 02:35:47 [main] INFO  utilities.LoggerUtility - Application Launched
